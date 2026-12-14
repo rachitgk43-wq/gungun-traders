@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Gungun Traders — wholesale and retail shopping for cosmetics, toys, gifts, stationery and plastic items in Maurawan, Unnao.">
+<title>Gungun Traders | Wholesale & Retail</title>
+<style>
+:root{--ink:#172033;--muted:#667085;--brand:#6d3bd1;--brand2:#ef5da8;--cream:#fffaf5;--line:#eee8f5}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Inter,system-ui,-apple-system,Segoe UI,Arial,sans-serif;color:var(--ink);background:#fff}
+a{color:inherit;text-decoration:none}.wrap{width:min(1120px,92%);margin:auto}
+header{position:sticky;top:0;z-index:10;background:#ffffffed;backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.nav{height:76px;display:flex;align-items:center;justify-content:space-between;gap:20px}
+.logo{display:flex;align-items:center;gap:11px;font-weight:850;font-size:19px;letter-spacing:-.5px}
+.mark{width:42px;height:42px;border-radius:14px;background:linear-gradient(135deg,var(--brand),var(--brand2));display:grid;place-items:center;color:#fff;font-size:20px;box-shadow:0 8px 20px #6d3bd133}
+nav{display:flex;gap:26px;color:#475467;font-size:14px;font-weight:650}
+.navbtn,.btn{display:inline-flex;align-items:center;justify-content:center;border-radius:999px;padding:12px 19px;background:var(--brand);color:#fff;font-weight:750;font-size:14px;box-shadow:0 8px 20px #6d3bd12b}
+.menu{display:none;border:0;background:#f5f0fc;border-radius:10px;padding:9px 12px;font-size:20px}
+.hero{background:radial-gradient(circle at 85% 18%,#f7d9ed 0,transparent 28%),radial-gradient(circle at 10% 90%,#e9e0ff 0,transparent 32%),var(--cream);padding:84px 0 76px;overflow:hidden}
+.hero-grid{display:grid;grid-template-columns:1.08fr .92fr;align-items:center;gap:50px}
+.eyebrow{display:inline-flex;align-items:center;gap:8px;color:var(--brand);background:#f0eaff;border:1px solid #e5d9ff;padding:8px 13px;border-radius:99px;font-size:12px;font-weight:850;letter-spacing:1px;text-transform:uppercase}
+h1{font-size:clamp(42px,6vw,68px);line-height:1.04;letter-spacing:-2.8px;margin:22px 0 18px}
+h1 span{background:linear-gradient(100deg,var(--brand),var(--brand2));-webkit-background-clip:text;background-clip:text;color:transparent}
+.lead{font-size:17px;line-height:1.75;color:var(--muted);max-width:560px;margin:0 0 28px}
+.actions{display:flex;gap:12px;flex-wrap:wrap}.btn.alt{background:#fff;color:var(--ink);border:1px solid var(--line);box-shadow:none}
+.hero-note{font-size:12px;color:#8b8495;margin-top:18px}
+.visual{position:relative;min-height:390px;display:grid;place-items:center}
+.orbit{width:min(390px,90vw);aspect-ratio:1;border-radius:50%;background:linear-gradient(145deg,#f2eaff,#ffe7f1);border:1px solid #fff;box-shadow:0 30px 80px #7c55a51c;display:grid;place-items:center;position:relative}
+.bag{width:190px;height:205px;border-radius:22px 22px 35px 35px;background:linear-gradient(145deg,#7447d7,#a45be0);box-shadow:0 24px 45px #6230aa44;display:flex;align-items:center;justify-content:center;flex-direction:column;color:white;transform:rotate(-5deg);position:relative}
+.bag:before{content:"";position:absolute;width:78px;height:55px;border:9px solid #7447d7;border-bottom:0;border-radius:55px 55px 0 0;top:-44px}
+.bag strong{font-size:20px;letter-spacing:-.5px}.bag small{font-size:10px;letter-spacing:2px;margin-top:5px}
+.float{position:absolute;background:#fff;border:1px solid #f0e8f6;border-radius:18px;padding:13px 16px;box-shadow:0 14px 35px #4a31501a;font-size:13px;font-weight:800}
+.f1{top:13%;left:0}.f2{right:-2%;top:30%}.f3{bottom:12%;left:7%}
+.section{padding:78px 0}.center{text-align:center}.kicker{color:var(--brand);font-size:12px;font-weight:850;letter-spacing:1.5px;text-transform:uppercase}
+h2{font-size:clamp(29px,4vw,42px);letter-spacing:-1.3px;margin:12px 0;color:var(--ink)}
+.sub{color:var(--muted);line-height:1.7;max-width:620px;margin:0 auto}
+.cards{display:grid;grid-template-columns:repeat(4,1fr);gap:17px;margin-top:38px}
+.card{border:1px solid var(--line);border-radius:22px;padding:24px 20px;background:#fff;transition:.2s}
+.card:hover{transform:translateY(-5px);box-shadow:0 18px 35px #34204b10;border-color:#d9c8f5}
+.emoji{width:54px;height:54px;border-radius:17px;background:#f5efff;display:grid;place-items:center;font-size:27px;margin-bottom:19px}
+.card h3{font-size:17px;margin:0 0 8px}.card p{font-size:13px;color:var(--muted);line-height:1.6;margin:0}
+.band{background:#201632;color:#fff;border-radius:28px;padding:42px 48px;display:flex;justify-content:space-between;align-items:center;gap:24px}
+.band h2{color:#fff;margin:0 0 9px}.band p{color:#d4c9e2;margin:0;line-height:1.6}.band .btn{background:#fff;color:#42228a;box-shadow:none;white-space:nowrap}
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:55px;align-items:center}
+.about-box{background:linear-gradient(145deg,#f4edff,#fff0f6);padding:34px;border-radius:25px}
+.about-box .big{font-size:54px;font-weight:900;letter-spacing:-3px;color:var(--brand)}
+.about-box p{color:var(--muted);line-height:1.7;margin-bottom:0}
+.points{display:grid;gap:15px;margin-top:24px}.point{display:flex;gap:12px;align-items:flex-start;color:#475467;font-size:14px;line-height:1.55}
+.tick{width:24px;height:24px;flex:0 0 24px;border-radius:50%;background:#eee6ff;color:var(--brand);display:grid;place-items:center;font-weight:900}
+.contact{background:#faf7ff}.contact-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:35px;margin-top:34px}
+.info,.formbox{background:#fff;border:1px solid var(--line);border-radius:22px;padding:27px}
+.info-item{padding:15px 0;border-bottom:1px solid var(--line)}.info-item:last-child{border:0}.info-item small{display:block;color:var(--muted);margin-bottom:5px}.info-item strong{font-size:15px}
+form{display:grid;gap:13px}label{font-size:12px;font-weight:750;color:#475467}input,textarea{width:100%;margin-top:6px;padding:13px 14px;border:1px solid #e6dfed;border-radius:12px;font:inherit;font-size:14px;outline:none}input:focus,textarea:focus{border-color:var(--brand)}textarea{min-height:100px;resize:vertical}button{cursor:pointer;border:0}
+.submit{padding:14px;border-radius:12px;background:var(--brand);color:#fff;font-weight:800;font-size:14px}
+footer{background:#171125;color:#d8d0e2;padding:27px 0;font-size:13px}.foot{display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}
+@media(max-width:800px){nav{display:none;position:absolute;top:76px;left:0;right:0;background:#fff;padding:20px 4%;border-bottom:1px solid var(--line);flex-direction:column;gap:18px}.nav.open nav{display:flex}.menu{display:block}.navbtn{display:none}.hero{padding:58px 0}.hero-grid,.about-grid,.contact-grid{grid-template-columns:1fr}.visual{min-height:330px}.cards{grid-template-columns:repeat(2,1fr)}.band{padding:30px;flex-direction:column;align-items:flex-start}.section{padding:60px 0}}
+@media(max-width:440px){.cards{grid-template-columns:1fr}.visual{min-height:290px}.float{font-size:11px;padding:10px 12px}.bag{transform:scale(.85) rotate(-5deg)}h1{letter-spacing:-1.8px}}
+</style>
+</head>
+<body>
+<header><div class="wrap nav" id="nav">
+  <a class="logo" href="#home"><span class="mark">G</span><span>Gungun Traders<small style="display:block;font-size:9px;letter-spacing:2px;color:#8b7c9c;margin-top:2px">WHOLESALE & RETAIL</small></span></a>
+  <nav><a href="#home">Home</a><a href="#categories">Categories</a><a href="#about">About Us</a><a href="#contact">Contact</a></nav>
+  <a class="navbtn" href="#contact">Get in Touch ↗</a>
+  <button class="menu" aria-label="Open menu" onclick="document.getElementById('nav').classList.toggle('open')">☰</button>
+</div></header>
+<main>
+<section class="hero" id="home"><div class="wrap hero-grid">
+  <div><span class="eyebrow">✦ Your everyday shopping destination</span>
+    <h1>Great finds.<br><span>Everyday value.</span></h1>
+    <p class="lead">Welcome to Gungun Traders — your local destination for useful everyday products, delightful gifts and more. Shop with us for wholesale and retail needs.</p>
+    <div class="actions"><a class="btn" href="#categories">Explore Categories →</a><a class="btn alt" href="#contact">Visit Our Store</a></div>
+    <p class="hero-note">A wide range of everyday essentials, all in one place.</p>
+  </div>
+  <div class="visual"><div class="orbit"><div class="bag"><strong>GUNGUN</strong><small>TRADERS</small></div></div>
+    <div class="float f1">✨ Everyday essentials</div><div class="float f2">🎁 Gifts & more</div><div class="float f3">🛍️ Wholesale + Retail</div>
+  </div>
+</div></section>
+<section class="section" id="categories"><div class="wrap center">
+  <div class="kicker">What you'll find here</div><h2>Shop our categories</h2>
+  <p class="sub">Explore a variety of products for your home, gifting, daily use and more.</p>
+  <div class="cards">
+    <article class="card"><div class="emoji">💄</div><h3>Cosmetics Items</h3><p>Beauty and personal-care picks for everyday needs.</p></article>
+    <article class="card"><div class="emoji">🧸</div><h3>Toys Items</h3><p>Fun finds and playful choices for little ones.</p></article>
+    <article class="card"><div class="emoji">🎁</div><h3>Gift & Stationery</h3><p>Thoughtful gifts, stationery and useful supplies.</p></article>
+    <article class="card"><div class="emoji">🧺</div><h3>Plastic Items</h3><p>Handy household products and everyday utilities.</p></article>
+  </div>
+</div></section>
+<section class="section" id="about"><div class="wrap about-grid">
+  <div><div class="kicker">About Gungun Traders</div><h2>Your local store for everyday needs.</h2>
+    <p class="sub" style="margin:0;max-width:520px">At Gungun Traders, we bring together a varied selection of everyday products in one convenient place. Whether you're shopping for yourself, your family or your business, we're happy to help.</p>
+    <div class="points"><div class="point"><span class="tick">✓</span><span>Wholesale and retail shopping</span></div><div class="point"><span class="tick">✓</span><span>Multiple product categories under one roof</span></div><div class="point"><span class="tick">✓</span><span>Convenient local store in Maurawan, Unnao</span></div></div>
+  </div>
+  <div class="about-box"><div class="big">G+</div><h3 style="margin:0 0 8px;font-size:22px">More choice. More convenience.</h3><p>From cosmetics and toys to gifts, stationery and plastic items — discover useful products for everyday life at Gungun Traders.</p></div>
+</div></section>
+<section class="section" style="padding-top:0"><div class="wrap"><div class="band"><div><h2>Looking for something specific?</h2><p>Get in touch with Gungun Traders. We'll be glad to help you find what you need.</p></div><a class="btn" href="#contact">Contact the Store ↗</a></div></div></section>
+<section class="section contact" id="contact"><div class="wrap">
+  <div class="center"><div class="kicker">Come say hello</div><h2>Visit or contact us</h2><p class="sub">We'd love to hear from you. Visit our store or send us a message.</p></div>
+  <div class="contact-grid"><div class="info">
+    <div class="info-item"><small>Store name</small><strong>Gungun Traders</strong></div>
+    <div class="info-item"><small>Address</small><strong>Chandan Ganj Bazar, Maurawan, Unnao, Uttar Pradesh, India</strong></div>
+    <div class="info-item"><small>Business type</small><strong>Wholesale & Retail</strong></div>
+    <div class="info-item"><small>Phone / WhatsApp</small><strong>Add your business number here</strong></div>
+    <p style="font-size:12px;color:#8b8495;line-height:1.6;margin-bottom:0">Store hours and contact number can be added before publishing.</p>
+  </div>
+  <div class="formbox"><h3 style="margin:0 0 18px">Send an enquiry</h3>
+    <form onsubmit="event.preventDefault();alert('Thanks for your enquiry! Please add your WhatsApp number or connect a form service to receive messages.');">
+      <label>Your name<input required placeholder="Enter your name"></label>
+      <label>Phone number<input type="tel" placeholder="Enter your phone number"></label>
+      <label>How can we help?<textarea required placeholder="Tell us what product or information you need"></textarea></label>
+      <button class="submit" type="submit">Send Enquiry →</button>
+    </form>
+  </div></div>
+</div></section>
+</main>
+<footer><div class="wrap foot"><span>© <span id="year"></span> Gungun Traders. All rights reserved.</span><span>Wholesale & Retail · Maurawan, Unnao</span></div></footer>
+<script>document.getElementById('year').textContent=new Date().getFullYear();document.querySelectorAll('nav a').forEach(a=>a.addEventListener('click',()=>document.getElementById('nav').classList.remove('open')));</script>
+</body></html>
